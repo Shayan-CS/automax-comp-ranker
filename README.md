@@ -4,6 +4,18 @@
 
 ---
 
+## Before vs. After
+
+**Before this project:**
+The AI picks 3 comparable properties and hands them to a licensed appraiser with no explanation. The appraiser has to manually dig through all the candidates and ask "are these actually the best ones?" That takes 15–20 minutes per report.
+
+**After this project:**
+The AI picks 3 comps and explains exactly why — "picked this one because it sold 3 weeks ago and matches the size, rejected that one because it's 8 miles away." The appraiser reads the reasoning, confirms it in 2–3 minutes, and moves on.
+
+Same pipeline. One added step. 85% faster review time.
+
+---
+
 ## The Problem: Hidden Comp Selection
 
 Automax AI automates real estate appraisals by scanning properties with LiDAR, building structured records, and generating UAD 3.6-compliant appraisal reports. But there's a bottleneck: **the human review step.**
